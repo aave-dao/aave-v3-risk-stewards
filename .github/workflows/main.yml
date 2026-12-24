@@ -28,38 +28,38 @@ jobs:
           sudo swapon /swapfile
           sudo swapon --show
 
-      - uses: bgd-labs/action-rpc-env@5191193b0de7443bda94b6f42092c83e32464adc
+      - uses: aave-dao/action-rpc-env@5191193b0de7443bda94b6f42092c83e32464adc
         with:
           ALCHEMY_API_KEY: ${{ secrets.ALCHEMY_API_KEY }}
           QUICKNODE_TOKEN: ${{ secrets.QUICKNODE_TOKEN }}
           QUICKNODE_ENDPOINT_NAME: ${{ secrets.QUICKNODE_ENDPOINT_NAME }}
 
-      - uses: bgd-labs/github-workflows/.github/actions/setup-node@main
+      - uses: aave-dao/github-workflows/.github/actions/setup-node@main
 
       - name: Run Foundry setup
-        uses: bgd-labs/github-workflows/.github/actions/foundry-setup@main
+        uses: aave-dao/github-workflows/.github/actions/foundry-setup@main
 
       - name: Run Forge size
-        uses: bgd-labs/github-workflows/.github/actions/foundry-size@main
+        uses: aave-dao/github-workflows/.github/actions/foundry-size@main
         continue-on-error: true
 
       - name: Run Gas report
-        uses: bgd-labs/github-workflows/.github/actions/foundry-gas-report@main
+        uses: aave-dao/github-workflows/.github/actions/foundry-gas-report@main
         continue-on-error: true
 
       - name: Run Forge tests
         id: test
-        uses: bgd-labs/github-workflows/.github/actions/foundry-test@main
+        uses: aave-dao/github-workflows/.github/actions/foundry-test@main
         with:
           MODE: ALL
 
       - name: Upload & Trigger Comment artifact
         if: always()
-        uses: bgd-labs/github-workflows/.github/actions/comment-artifact@main
+        uses: aave-dao/github-workflows/.github/actions/comment-artifact@main
         with:
           nameSuffix: "default"
 
   test-js:
-    uses: bgd-labs/github-workflows/.github/workflows/test-node.yml@main
+    uses: aave-dao/github-workflows/.github/workflows/test-node.yml@main
     if: github.event.pull_request.head.repo.full_name == github.repository
     secrets: inherit
