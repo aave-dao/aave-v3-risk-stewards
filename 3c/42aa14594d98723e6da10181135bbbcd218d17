@@ -1,0 +1,19 @@
+.github/workflows/main.yml
+  s_f101d821e04b18::t_acc69eefe954b6 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3c42aa14594d98723e6da10181135bbbcd218d17",
+  "prompts": {},
+  "sessions": {
+    "s_f101d821e04b18": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6188a2a-9590-41e3-b6c1-0a968f090643",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
