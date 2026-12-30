@@ -25,8 +25,7 @@
   "homepage": "https://github.com/bgd-labs/aave-v3-risk-stewards#readme",
   "devDependencies": {
     "@aave-dao/aave-address-book": "^4.55.3",
-    "@bgd-labs/js-utils": "^1.4.7",
-    "@bgd-labs/toolbox": "^0.2.17",
+    "@aave-dao/toolbox": "^0.10.0",
     "@ethersproject/hardware-wallets": "^5.7.0",
     "@inquirer/core": "^10.2.2",
     "@inquirer/prompts": "^7.8.6",
@@ -44,7 +43,7 @@
     "ts-node": "^10.9.1",
     "tsx": "^4.16.3",
     "typescript": "^5.0.4",
-    "viem": "^2.45.2",
+    "viem": "^2.56.6",
     "vitest": "^3.2.4"
   }
 }

@@ -1,6 +1,6 @@
 [submodule "lib/aave-capo"]
 	path = lib/aave-capo
-	url = https://github.com/bgd-labs/aave-price-feeds
+	url = https://github.com/aave-dao/aave-price-feeds
 [submodule "lib/aave-helpers"]
 	path = lib/aave-helpers
 	url = git@github.com:aave-dao/aave-helpers.git
