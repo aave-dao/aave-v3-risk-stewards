@@ -1,0 +1,25 @@
+generator/cli.ts
+  s_dac9f24d8cb6ff::t_3574457f769c38 14
+package.json
+  s_dac9f24d8cb6ff::t_69d6248df1096d 28,46
+pnpm-lock.yaml
+  s_dac9f24d8cb6ff::t_f3ebaa5da8ccc9 13-16,69-70,82-83,88-91,600,607,614,618,652-654,1530-1531,1533,1536-1537,1570,1576,1835-1836,1838,1841-1842,2020-2021,2053,2055,2057,2065-2067,2900-2903,3771,3773,3912,3918,4299,4306-4308,4313,4536
+remappings.txt
+  s_dac9f24d8cb6ff::t_c421fed18fbbac 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "795bde090b1c907458e490cf005226b28cb185f3",
+  "prompts": {},
+  "sessions": {
+    "s_dac9f24d8cb6ff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a08dd03c-e382-4058-af67-5887c9020df3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
